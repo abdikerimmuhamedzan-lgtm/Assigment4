@@ -21,12 +21,22 @@ class Graph:
                 edges.append(f"({edge[0]}, {edge[1]})")
             print(f"{vertex}: {', '.join(edges)}")
 
-g = Graph()
-g.add_vertex("A")
-g.add_vertex("B")
-g.add_vertex("C")
-g.add_edge("A", "B", 4)
-g.add_edge("A", "C", 2)
-g.add_edge("B", "C", 1)
 
-g.print_graph()
+g = Graph()
+
+g.add_vertex('A')
+g.add_vertex('B')
+g.add_vertex('C')
+g.add_vertex('D')
+g.add_vertex('E')
+g.add_vertex('F')
+
+g.add_edge('B', 'A', 14)
+g.add_edge('C', 'B', 15)
+g.add_edge('D', 'C', 11)
+g.add_edge('E', 'C', 1)
+g.add_edge('F', 'B', 8)
+g.add_edge('A', 'C', 6)
+g.add_edge('D', 'E', 1)
+
+g.print_graph() 
